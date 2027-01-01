@@ -1,0 +1,233 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="KITUPA CONNECT LIMITED - Building connected digital solutions for Africa and beyond.">
+  <title>KITUPA CONNECT LIMITED | Digital Connections</title>
+  <style>
+    :root {
+      --blue: #073b78;
+      --deep: #061d3b;
+      --gold: #e5ad35;
+      --white: #fff;
+      --light: #f3f6fb;
+      --text: #25344a;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, sans-serif;
+      color: var(--text);
+      line-height: 1.6;
+      background: var(--white);
+    }
+    header {
+      background: var(--deep);
+      color: white;
+      padding: 16px 7%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .brand { font-size: 21px; font-weight: 800; letter-spacing: .5px; }
+    .brand span { color: var(--gold); }
+    nav { display: flex; gap: 20px; flex-wrap: wrap; align-items: center; }
+    nav a { color: white; text-decoration: none; font-size: 14px; }
+    nav a:hover { color: var(--gold); }
+    button {
+      border: 0; cursor: pointer; border-radius: 7px;
+      padding: 10px 16px; font-weight: bold;
+    }
+    .language { background: var(--gold); color: var(--deep); }
+    .hero {
+      padding: 95px 8%;
+      color: white;
+      background: linear-gradient(120deg, #061d3b, #07549b);
+      text-align: center;
+    }
+    .hero .eyebrow { color: var(--gold); font-weight: bold; letter-spacing: 2px; }
+    h1 { font-size: clamp(34px, 6vw, 58px); line-height: 1.15; margin: 18px auto; max-width: 850px; }
+    .hero p { max-width: 700px; margin: 0 auto 28px; color: #e4edf8; font-size: 18px; }
+    .primary {
+      display: inline-block; padding: 13px 23px; border-radius: 7px;
+      background: var(--gold); color: var(--deep); text-decoration: none; font-weight: bold;
+    }
+    section { padding: 65px 8%; }
+    .section-title { text-align: center; color: var(--blue); font-size: 30px; margin-bottom: 12px; }
+    .intro { text-align: center; max-width: 760px; margin: 0 auto 35px; }
+    .about { background: var(--light); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+    .card {
+      background: white; border-radius: 12px; padding: 25px;
+      box-shadow: 0 5px 22px #102b5010; border-top: 4px solid var(--gold);
+    }
+    .card h3 { color: var(--blue); margin-bottom: 10px; }
+    .card p { font-size: 15px; }
+    .bundle { background: var(--deep); color: white; text-align: center; }
+    .bundle h2 { color: white; }
+    .bundle p { max-width: 720px; margin: 15px auto 25px; color: #e1eaf5; }
+    .contact { text-align: center; background: var(--light); }
+    footer { background: #04152c; color: #c9d5e5; text-align: center; padding: 25px 8%; font-size: 14px; }
+    @media(max-width:600px) {
+      header { justify-content: center; text-align: center; }
+      nav { justify-content: center; gap: 13px; }
+      section { padding: 48px 6%; }
+      .hero { padding: 70px 6%; }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="brand">KITUPA <span>CONNECT</span></div>
+  <nav>
+    <a href="#home" data-en="Home" data-sw="Mwanzo">Home</a>
+    <a href="#about" data-en="About" data-sw="Kuhusu">About</a>
+    <a href="#platforms" data-en="Platforms" data-sw="Huduma">Platforms</a>
+    <a href="#contact" data-en="Contact" data-sw="Mawasiliano">Contact</a>
+    <button class="language" id="languageBtn" onclick="toggleLanguage()">Kiswahili</button>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="eyebrow">KITUPA CONNECT LIMITED</div>
+    <h1 data-en="Connecting People Through Digital Innovation"
+        data-sw="Kuunganisha Watu Kupitia Ubunifu wa Kidijitali">
+      Connecting People Through Digital Innovation
+    </h1>
+    <p data-en="Building accessible, reliable and innovative digital platforms for Tanzania, Africa and beyond."
+       data-sw="Tunajenga mifumo ya kidijitali inayopatikana kwa urahisi, inayoaminika na yenye ubunifu kwa Tanzania, Afrika na dunia.">
+      Building accessible, reliable and innovative digital platforms for Tanzania, Africa and beyond.
+    </p>
+    <a class="primary" href="#platforms" data-en="Explore Our Platforms" data-sw="Tazama Huduma Zetu">Explore Our Platforms</a>
+  </section>
+
+  <section class="about" id="about">
+    <h2 class="section-title" data-en="Who We Are" data-sw="Sisi Ni Nani">Who We Are</h2>
+    <p class="intro"
+       data-en="KITUPA CONNECT LIMITED is a technology-focused company developing connected digital services under one unified ecosystem. Our goal is to make everyday services more accessible through technology."
+       data-sw="KITUPA CONNECT LIMITED ni kampuni inayolenga teknolojia na kuendeleza huduma mbalimbali za kidijitali chini ya mfumo mmoja jumuishi. Lengo letu ni kurahisisha upatikanaji wa huduma za kila siku kupitia teknolojia.">
+      KITUPA CONNECT LIMITED is a technology-focused company developing connected digital services under one unified ecosystem. Our goal is to make everyday services more accessible through technology.
+    </p>
+    <div class="grid">
+      <div class="card">
+        <h3 data-en="Our Vision" data-sw="Dira Yetu">Our Vision</h3>
+        <p data-en="To become an internationally recognised digital technology company by 2036."
+           data-sw="Kuwa kampuni ya teknolojia ya kidijitali inayotambulika kimataifa ifikapo mwaka 2036.">
+          To become an internationally recognised digital technology company by 2036.
+        </p>
+      </div>
+      <div class="card">
+        <h3 data-en="Our Mission" data-sw="Dhamira Yetu">Our Mission</h3>
+        <p data-en="To create useful, secure and accessible digital solutions that connect people and services."
+           data-sw="Kuunda suluhisho za kidijitali zenye manufaa, usalama na urahisi wa matumizi zinazounganisha watu na huduma.">
+          To create useful, secure and accessible digital solutions that connect people and services.
+        </p>
+      </div>
+      <div class="card">
+        <h3 data-en="Our Approach" data-sw="Namna Yetu ya Kazi">Our Approach</h3>
+        <p data-en="One connected ecosystem, supported by specialised platforms and shared technology services."
+           data-sw="Mfumo mmoja jumuishi unaoungwa mkono na majukwaa maalumu na huduma za pamoja za teknolojia.">
+          One connected ecosystem, supported by specialised platforms and shared technology services.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="platforms">
+    <h2 class="section-title" data-en="Our Digital Platforms" data-sw="Majukwaa Yetu ya Kidijitali">Our Digital Platforms</h2>
+    <p class="intro" data-en="A growing ecosystem of digital services developed under the KITUPA brand."
+       data-sw="Mfumo unaokua wa huduma za kidijitali unaoendelezwa chini ya chapa ya KITUPA.">
+      A growing ecosystem of digital services developed under the KITUPA brand.
+    </p>
+    <div class="grid">
+      <div class="card">
+        <h3>KITUPA BUNDLE</h3>
+        <p data-en="A digital platform for mobile data and internet bundle services."
+           data-sw="Jukwaa la kidijitali kwa huduma za vifurushi vya intaneti na data.">
+          A digital platform for mobile data and internet bundle services.
+        </p>
+        <p><a href="https://www.kitupabundle.co.tz/">Visit KITUPA BUNDLE</a></p>
+      </div>
+      <div class="card">
+        <h3>KITUPA MOBILE</h3>
+        <p data-en="A planned platform for mobile-related digital services."
+           data-sw="Jukwaa linaloandaliwa kwa huduma mbalimbali zinazohusiana na simu.">
+          A planned platform for mobile-related digital services.
+        </p>
+      </div>
+      <div class="card">
+        <h3>KITUPA WIFI</h3>
+        <p data-en="A planned platform for internet connectivity services."
+           data-sw="Jukwaa linaloandaliwa kwa huduma za muunganisho wa intaneti.">
+          A planned platform for internet connectivity services.
+        </p>
+      </div>
+      <div class="card">
+        <h3>KITUPA PAY</h3>
+        <p data-en="A planned digital payments platform."
+           data-sw="Jukwaa la malipo ya kidijitali linaloandaliwa.">
+          A planned digital payments platform.
+        </p>
+      </div>
+      <div class="card">
+        <h3>KITUPA TV PAYMENTS</h3>
+        <p data-en="A planned platform for television subscription payments."
+           data-sw="Jukwaa linaloandaliwa kwa malipo ya vifurushi vya televisheni.">
+          A planned platform for television subscription payments.
+        </p>
+      </div>
+      <div class="card">
+        <h3>KITUPA CHAT ROOM</h3>
+        <p data-en="A planned communication platform connecting users and agents."
+           data-sw="Jukwaa la mawasiliano linaloandaliwa kuwaunganisha wateja na mawakala.">
+          A planned communication platform connecting users and agents.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="bundle">
+    <h2 data-en="Our First Digital Platform" data-sw="Jukwaa Letu la Kwanza la Kidijitali">Our First Digital Platform</h2>
+    <p data-en="KITUPA BUNDLE is the first platform in the KITUPA CONNECT ecosystem, focused on making bundle services accessible through a digital experience."
+       data-sw="KITUPA BUNDLE ni jukwaa la kwanza katika mfumo wa KITUPA CONNECT, likilenga kurahisisha upatikanaji wa vifurushi kupitia huduma za kidijitali.">
+      KITUPA BUNDLE is the first platform in the KITUPA CONNECT ecosystem, focused on making bundle services accessible through a digital experience.
+    </p>
+    <a class="primary" href="https://www.kitupabundle.co.tz/">www.kitupabundle.co.tz</a>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2 class="section-title" data-en="Connect With Us" data-sw="Wasiliana Nasi">Connect With Us</h2>
+    <p class="intro" data-en="For information about our first platform, visit KITUPA BUNDLE."
+       data-sw="Kwa taarifa kuhusu jukwaa letu la kwanza, tembelea KITUPA BUNDLE.">
+      For information about our first platform, visit KITUPA BUNDLE.
+    </p>
+    <a class="primary" href="https://www.kitupabundle.co.tz/">Visit KITUPA BUNDLE</a>
+  </section>
+</main>
+
+<footer>
+  <p>© <span id="year"></span> KITUPA CONNECT LIMITED. All rights reserved.</p>
+  <p data-en="Digital innovation. Connected future." data-sw="Ubunifu wa kidijitali. Mustakabali uliounganishwa.">
+    Digital innovation. Connected future.
+  </p>
+</footer>
+
+<script>
+  let currentLanguage = "en";
+  function toggleLanguage() {
+    currentLanguage = currentLanguage === "en" ? "sw" : "en";
+    document.querySelectorAll("[data-en]").forEach(element => {
+      element.textContent = element.dataset[currentLanguage];
+    });
+    document.getElementById("languageBtn").textContent =
+      currentLanguage === "en" ? "Kiswahili" : "English";
+    document.documentElement.lang = currentLanguage;
+  }
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
